@@ -1,0 +1,26 @@
+# Site settings for GitHub Pages (Jekyll)
+title: Gokul N K
+author: Gokul N K
+description: Blog posts by Gokul N K.
+
+# Project site: served at https://nkgokul.github.io/blogs/
+baseurl: "/blogs"
+
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+timezone: Asia/Kolkata
+permalink: /:year/:month/:day/:title/
+show_excerpts: true
+github_username: nkgokul
+
+minima:
+  date_format: "%-d %B %Y"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

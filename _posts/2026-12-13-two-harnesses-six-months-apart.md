@@ -1,6 +1,9 @@
-# Two harnesses, six months apart
-
-*13 December 2026 · Gokul N K*
+---
+layout: post
+title: "Two harnesses, six months apart"
+date: 2026-12-13 20:30:00 +0530
+author: Gokul N K
+---
 
 This year I built two learning harnesses for myself. The first, in April, was for chess. The second, in October, was for Sanskrit.
 
